@@ -12,3 +12,12 @@ This repository timestamps the analysis plan and prompts for the **pilot** round
 - `data/VALIDATION.md`: the validation groups and their success criteria, based on published human results.
 - `CONTEXT.md`: the project glossary.
 - `SHA256SUMS`: checksums of all files above.
+
+## Pilot 2 (v2), pushed before any pilot 2 game data
+
+`games_v2/` holds the frozen prompts (`PROMPTS_v2.md`, `prompts_v2.py`), the analysis plan (`ANALYSIS_PLAN_v2.md`) and code for pilot 2. Pilot 2 tests whether bigger base models (7–9B), fine-tuned on texts by economists, moral philosophers and other scientists, reproduce the known human differences in economic games.
+
+**Status, stated honestly**
+- These files were pushed on 2026-12-14, during adapter training and before any pilot 2 game answers were generated.
+- The only exception is a small smoke test to check answer parsing and timing. It ran on the untuned base models before freezing.
+- Pilot 2 is still a pilot, so exploratory. The confirmatory study will be preregistered on OSF.
